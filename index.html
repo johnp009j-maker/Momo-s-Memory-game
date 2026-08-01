@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Card Match</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="message-flank message-left" id="statusMessageLeft"></div>
+      <h1>Goddess Momo</h1>
+      <div class="message-flank message-right" id="statusMessageRight"></div>
+    </header>
+
+    <div class="stat-pills">
+      <div class="stat-pill">
+        <span class="pill-label">Moves</span>
+        <span class="pill-value" id="moves">0</span>
+      </div>
+      <div class="stat-pill">
+        <span class="pill-label">Time</span>
+        <span class="pill-value" id="timer">0:00</span>
+      </div>
+    </div>
+
+    <div class="board" id="board"></div>
+
+    <div class="controls">
+      <select id="difficulty">
+        <option value="8x2">Easy (8x2)</option>
+        <option value="10x3">Medium (10x3)</option>
+        <option value="14x4">Hard (14x4)</option>
+        <option value="16x5">Expert (16x5)</option>
+        <option value="20x5">Master (20x5)</option>
+      </select>
+      <button id="restartBtn">Restart</button>
+    </div>
+  </div>
+
+  <!-- Win overlay -->
+  <div class="overlay hidden" id="winOverlay">
+    <div class="win-card">
+      <h2>You matched them all!</h2>
+      <p id="winStats"></p>
+      <button id="playAgainBtn">Play Again</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
